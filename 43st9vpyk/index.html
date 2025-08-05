@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Abhiruchi Restaurant - Bellary</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#reservation">Reservation</a>
+    <a href="#location">Location</a>
+    <a href="#blog">Blog</a>
+  </nav>
+
+  <!-- Home -->
+  <section id="home">
+    <h2>Welcome to Abhiruchi</h2>
+    <p>Experience authentic South Indian cuisine in the heart of Bellary.</p>
+    <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?q=80&w=1170&auto=format&fit=crop" alt="Restaurant View">
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Since 1995, Abhiruchi Restaurant has served the people of Bellary with traditional recipes and heartfelt hospitality. Join us for a memorable culinary journey.</p>
+    <img src="https://images.unsplash.com/photo-1551218808-94e220e084d2?q=80&w=880&auto=format&fit=crop" alt="About Abhiruchi">
+  </section>
+
+ <!-- Menu -->
+<section id="menu">
+  <h2>Our Menu</h2>
+  <p>Handpicked dishes crafted with seasonal ingredients.</p>
+
+  <div class="filters">
+    <button onclick="filterMenu('all')">All</button>
+    <button onclick="filterMenu('veg')">Vegetarian</button>
+    <button onclick="filterMenu('non-veg')">Non-Vegetarian</button>
+    <button onclick="filterMenu('special')">Special</button>
+  </div>
+
+  <div class="grid" id="menu-items">
+    <!-- Vegetarian -->
+    <div class="card veg">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.qb5HvIDd5t6QPvLdf_MTDAHaLG?pid=Api&P=0&h=180" alt="Paneer Butter Masala">
+      <p>Paneer Butter Masala</p>
+    </div>
+  
+    <!-- Non-Vegetarian -->
+    <div class="card non-veg">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.nTT5tvHk0Up59zRcC6oEygHaHa?pid=Api&P=0&h=180" alt="Chicken Curry">
+      <p>Chicken Curry</p>
+    </div>
+  
+    <!-- Special -->
+    <div class="card special">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.l62xwzjz4Hd3ueArOt4lugHaHa?pid=Api&P=0&h=180" alt="Special Biryani">
+      <p>Special Hyderabadi Biryani</p>
+    </div>
+  
+    <!-- Vegetarian -->
+    <div class="card veg">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.bepcXnRrP_W5dTQEaCl00AHaE8?pid=Api&P=0&h=180" alt="Masala Dosa">
+      <p>Masala Dosa</p>
+    </div>
+  
+    <!-- Vegetarian -->
+    <div class="card veg">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.0rUaUWEqxiaWgX2FPotp5AHaEK?pid=Api&P=0&h=180" alt="Veg Pulao">
+      <p>Veg Pulao</p>
+    </div>
+  
+    <!-- Non-Vegetarian -->
+    <div class="card non-veg">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.0rUaUWEqxiaWgX2FPotp5AHaEK?pid=Api&P=0&h=180" alt="Tandoori Chicken">
+      <p>Tandoori Chicken</p>
+    </div>
+  
+    <!-- Special -->
+    <div class="card special">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.Vm-iM5hn-PUUZUuXZwXGkQHaEs?pid=Api&P=0&h=180" alt="Chef's Special Thali">
+      <p>Chef's Special Thali</p>
+    </div>
+  </div>
+  
+  
+</section>
+
+   
+  <!-- Gallery -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p>A glimpse into our ambiance and service.</p>
+    <div class="grid">
+      <div class="card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.2D5ixOXfTYZd7XamlP_oBgHaE7?pid=Api&P=0&h=180" alt="Dining View 1">
+        <p>Traditional Dining</p>
+      </div>
+      <div class="card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.OgV4h82nmc5Ap7xfRh-ULQHaE7?pid=Api&P=0&h=180" alt="Dining View 2">
+        <p>Family Section</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation -->
+  <section id="reservation">
+    <h2>Book a Table</h2>
+    <p>Reserve your table online and avoid the wait!</p>
+    <form onsubmit="return confirmReservation()">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <input type="date" required />
+      <input type="time" required />
+      <button type="submit">Reserve Now</button>
+    </form>
+    <p id="reservation-status" style="margin-top: 10px;"></p>
+  </section>
+
+  <!-- Location -->
+  <section id="location">
+    <h2>Location</h2>
+    <p>📍 Bellary, Karnataka</p>
+    <img src="https://plus.unsplash.com/premium_photo-1661953124283-76d0a8436b87?q=80&w=1188&auto=format&fit=crop" alt="Location Map">
+  </section>
+
+  <!-- Blog -->
+  <section id="blog">
+    <h2>Our Blog</h2>
+    <p>Get a taste of our kitchen secrets and food stories.</p>
+    <div class="grid">
+      <div class="card">
+        <img src="https://plus.unsplash.com/premium_photo-1718285552243-85861ac9e179?q=80&w=1170&auto=format&fit=crop" alt="Biryani Story">
+        <p>Secrets of Perfect Biryani</p>
+      </div>
+      <div class="card">
+        <img src="https://plus.unsplash.com/premium_photo-1673922424981-cff99fdc4e4f?q=80&w=1170&auto=format&fit=crop" alt="Chef Blog">
+        <p>Meet Our Head Chef</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+<footer>
+  <p>&copy; 2025 Abhiruchi Restaurant - Bellary | Crafted with ❤</p>
+  <div class="social-icons">
+    <a href="https://facebook.com" target="_blank">📘</a>
+    <a href="https://instagram.com" target="_blank">📸</a>
+    <a href="https://twitter.com" target="_blank">🐦</a>
+  </div>
+</footer>
+  <script src="script.js"></script>
+</body>
+</html>
